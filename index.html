@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- Font Awesome CDN -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+       <style>
+.navbar{
+    width:100%;
+    padding:15px 50px;
+    position:absolute;
+    top:0;
+    left:0;
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index:100;
+    background:red;
+
+}
+.logo{
+    font-size:28px;
+    font-weight:700;
+    color:#e50914;
+    letter-spacing: 2px;
+    cursor: pointer;
+}
+.nav-links a{
+text-decoration: none;
+color:#160101;
+font-size:14px;
+font-weight:500;
+opacity:0.85;
+
+}
+.nav-icons{
+    display:flex;
+    align-items:center;
+    gap:20px;
+
+}
+.nav-icons i{
+    font-size:18px;
+    color:#0c0101;
+    cursor:pointer;
+    opacity:0.85;
+
+}
+.nav-icons i:hover{
+    opacity:inherit;
+}
+.profile{
+    width:32px;
+    height:32px;
+    border-radius: 50%;
+    cursor:pointer;
+
+}
+
+
+
+
+       </style>
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">Logo</div>
+    <nav class="nav-links">
+    
+        <a href="#" >Home</a>
+        <a href="#" >Series</a>
+        <a href="#" >Movies</a>
+        <a href="#" >Tv Shows</a>
+        <a href="#">Pages</a>
+    </nav>
+    <div class="nav-icons">
+        <i class="fa-solid fa-bell"></i>
+       <i class="fa-light fa-magnifying-glass fa-bounce" style="color: #0b0c0f;"></i>
+       <i class="fa-solid fa-user"></i>
+
+</div>
+    </header>
+</body>
+</html>
